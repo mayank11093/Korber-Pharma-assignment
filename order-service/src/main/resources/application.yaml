@@ -1,0 +1,23 @@
+# inventory-service/src/main/resources/application.yml
+spring:
+  datasource:
+    url: jdbc:h2:mem:orderdb
+    username: sa
+    password:
+    driverClassName: org.h2.Driver
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+  liquibase:
+    change-log: classpath:db/db.changelog-master.xml
+  jackson:
+    default-property-inclusion: non_null
+inventory:
+  base-url: http://localhost:8081

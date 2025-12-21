@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:inventorydb
+    username: sa
+    password:
+    driverClassName: org.h2.Driver
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+  liquibase:
+    change-log: classpath:db/db.changelog-master.xml
+  jackson:
+    default-property-inclusion: non_null
+server:
+  port: 8081
