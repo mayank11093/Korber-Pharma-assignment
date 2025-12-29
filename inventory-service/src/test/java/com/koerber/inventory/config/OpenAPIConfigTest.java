@@ -3,18 +3,11 @@ package com.koerber.inventory.config;
 import io.swagger.v3.oas.models.OpenAPI;
 import io.swagger.v3.oas.models.info.Info;
 import org.junit.jupiter.api.Test;
-import org.mockito.Mockito;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.junit.jupiter.api.extension.ExtendWith;
 
 import static org.junit.jupiter.api.Assertions.*;
-import static org.mockito.Mockito.*;
 
-/*
-  Tests:
-  - customOpenAPI returns a non-null OpenAPI with expected Info fields
-  - using a Mockito spy we verify the method invocation (demonstrates Mockito usage)
-*/
 @ExtendWith(MockitoExtension.class)
 class OpenAPIConfigTest {
 

@@ -22,7 +22,7 @@ import java.util.concurrent.atomic.AtomicLong;
 public class OrderService {
     private final OrderRepository repo;
     private final InventoryClient inventoryClient;
-    private final AtomicLong idSeq = new AtomicLong(5000); // simple generator
+    private final AtomicLong idSeq = new AtomicLong(5000);
 
     public OrderService(OrderRepository repo, InventoryClient inventoryClient) {
         this.repo = repo;
